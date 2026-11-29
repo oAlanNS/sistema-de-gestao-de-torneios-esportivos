@@ -28,7 +28,7 @@ public class Campeonato {
     }
 
     public String exibirResumo() {
-        return "Campeonato: " + nome+ " | Equipes: " + equipes.size() + " | Partidas: " + partidas.size();
+        return "Campeonato: " + nome+ " | As Equipes: " + equipes.size() + " | Partidas: " + partidas.size();
     }
 
     public String getNome() {
