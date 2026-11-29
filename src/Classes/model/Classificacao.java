@@ -1,5 +1,6 @@
 package Classes.model;
 
-public class Classificacao {
-    
+public interface Classificacao {
+    int calcularPontuacao();
+    String obterResumoClassificacao();
 }
